@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shop Cart</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+  <header>
+    <h1>Mini Shop</h1>
+    <p id="greeting">Welcome, guest!</p>
+    <p id="cacheMessage"></p>
+  </header>
+
+  <!-- login and preferences -->
+  <section class="box" id="settings">
+    <h2>Your details</h2>
+
+    <div class="row">
+      <input type="text" id="username" placeholder="Enter your name" />
+      <button id="loginButton">Login</button>
+    </div>
+
+    <div class="row">
+      <label for="fontSelect">Font:</label>
+      <select id="fontSelect">
+        <option value="Arial">Arial</option>
+        <option value="Times New Roman">Times New Roman</option>
+        <option value="Courier New">Courier New</option>
+        <option value="Verdana">Verdana</option>
+      </select>
+    </div>
+
+    <div class="row">
+      <label for="currencySelect">Currency:</label>
+      <select id="currencySelect">
+        <option value="R">Rand (R)</option>
+        <option value="$">Dollar ($)</option>
+        <option value="€">Euro (€)</option>
+      </select>
+
+      <label for="shippingSelect">Shipping:</label>
+      <select id="shippingSelect">
+        <option value="Standard">Standard</option>
+        <option value="Express">Express</option>
+        <option value="Collect">Collect in store</option>
+      </select>
+    </div>
+
+    <button id="resetButton">Reset preferences</button>
+  </section>
+
+  <main>
+    <!-- product catalog -->
+    <section class="box" id="catalog">
+      <h2>Products</h2>
+      <div id="productList"></div>
+    </section>
+
+    <!-- shopping cart -->
+    <section class="box" id="cart">
+      <h2>Your Cart</h2>
+      <ul id="cartList"></ul>
+      <p id="total">Total: R0</p>
+      <p id="shippingInfo"></p>
+      <button id="clearButton">Empty cart</button>
+    </section>
+  </main>
+
+  <script src="main.js"></script>
+
+</body>
+</html>
