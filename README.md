@@ -14,3 +14,7 @@ The project uses the different browser storage options:
 1. Clone the repo
 2. Open the folder in VS Code and run `index.html` with the Live Server extension (cookies and the service worker dont work if you just double click the file)
 3. Add some products to the cart, enter your name and pick your preferences, then refresh the page to see them saved
+
+## Credits
+
+Product photos are from [Unsplash](https://unsplash.com).

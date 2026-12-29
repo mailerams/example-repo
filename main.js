@@ -1,9 +1,9 @@
 // E-commerce cart using localStorage, sessionStorage, cookies and cache
 
 var products = [
-  { id: 1, name: "Headphones", price: 349.99, image: "images/headphones.svg" },
-  { id: 2, name: "Coffee Mug", price: 89.5, image: "images/mug.svg" },
-  { id: 3, name: "Backpack", price: 599.99, image: "images/backpack.svg" }
+  { id: 1, name: "Headphones", price: 349.99, image: "images/headphones.jpg" },
+  { id: 2, name: "Coffee Mug", price: 89.5, image: "images/mug.jpg" },
+  { id: 3, name: "Backpack", price: 599.99, image: "images/backpack.jpg" }
 ];
 
 let cart = [];

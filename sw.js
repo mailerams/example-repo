@@ -1,12 +1,12 @@
 // service worker to cache the images and css
 
-const CACHE_NAME = "shop-cache-v1";
+const CACHE_NAME = "shop-cache-v2";
 
 const filesToCache = [
   "styles.css",
-  "images/headphones.svg",
-  "images/mug.svg",
-  "images/backpack.svg"
+  "images/headphones.jpg",
+  "images/mug.jpg",
+  "images/backpack.jpg"
 ];
 
 // save the files when the worker installs
